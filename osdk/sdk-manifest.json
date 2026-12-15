@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-731-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco7314",
+  "ontologySha256": "ec53689ed25bf7ff7c8cbffa55586e5c6dd1d3c9d5e98f4fd62e6d7d434ad3d0",
+  "ontologyMetadataSha256": "554a735f1c7b3989553957205a3a43fc2b3393f28d643fc429d43265cba8dae2",
+  "sdkTreeSha256": "85ad3af49414541d17a1724ae5b5f76591b098fcc85d41f0641414528f5fff0a",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "3e6de14c885f971ac85c18d3d2666a4e53e45eb2ecc3c983d7aa8b94a37fcd57"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "2a57005b6a29d22397720ab96ef73eb4a27b61bd4b11c6c69dd96210bdc664a6"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "aefc53150ec7639396b4080f73f46435aca9ca289b943ce1cca9081966fcd9ec"
+    },
+    {
+      "path": "sdk/ontology/actions/approveKilnSchedule.ts",
+      "sha256": "b178af4a4fbd7086a07dd66921194e4792318e6f0a424981fd3c0ab25cf7a3a1"
+    },
+    {
+      "path": "sdk/ontology/actions/assignTaskToCrew.ts",
+      "sha256": "d3d6db7a8e8596d7a9dff7840ba0c30eb02cfcf9109b9c8b0b749bbb20a3d812"
+    },
+    {
+      "path": "sdk/ontology/actions/escalateGovernorDecision.ts",
+      "sha256": "c43cb0651ab01ab0864adc303c839a254f58e74c9b7cfa576685de2975ffbb26"
+    },
+    {
+      "path": "sdk/ontology/actions/placeSupplyOrder.ts",
+      "sha256": "17e50c451d1872d42cf10d5a8ac6b3a70263620f95db4828c69eb3f723745e78"
+    },
+    {
+      "path": "sdk/ontology/actions/recordClayBatchReceipt.ts",
+      "sha256": "dde9a298ef6f96b9b69c72da82cbbc07e4c85be68933cbf02fd5a69fb650fa25"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "6fdb261cf815065acfde4741e97ba6f173aae5c08a7a95ea3482997da4891325"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "fb91f74e029b641abf213ca9b1232e0a128ef840bc72cbbd59af04b99271ce3f"
+    },
+    {
+      "path": "sdk/ontology/objects/ClayBatch.ts",
+      "sha256": "bbb6a0b5965ce5bef61d88a1c9b08a30890fb017e1ea3c1e1945da6172bc7950"
+    },
+    {
+      "path": "sdk/ontology/objects/CoordinationGovernor.ts",
+      "sha256": "a1b94d09af67d3bf483c811664e584c2d5bb772de2fbb77cdfb6b58bafd6ebaa"
+    },
+    {
+      "path": "sdk/ontology/objects/KilnSchedule.ts",
+      "sha256": "fac55359b4ae64f957aa5efab61710b333f72ee37bce1a879d74277d0034bd4b"
+    },
+    {
+      "path": "sdk/ontology/objects/PotteryCrew.ts",
+      "sha256": "fcfa60f886dab4b6831b9bb8e495c8381fea85415cc1954bf884d04ae872b1e9"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyOrder.ts",
+      "sha256": "c69a65f49e89049281822408422cdc5da541bbabf76d3779615859b54da996d3"
+    },
+    {
+      "path": "sdk/ontology/objects/WorkshopTask.ts",
+      "sha256": "15451a6866b43c10b25464dc1be49cecdbed8be6a6555b214f0248a90194d8b8"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
